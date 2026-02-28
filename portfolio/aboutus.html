@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABOUT US PAGE</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            background-color: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-family: sans-serif;
+        }
+
+        .MAIN {
+            background-color: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(14px);
+            padding: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 0 60px rgba(0, 255, 255, 0.1);
+            width: 90%;
+            max-width: 1200px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        /* ===== DESKTOP (FLEX) ===== */
+        .content {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        img {
+            height: 280px;
+            width: 280px;
+            border-radius: 50%;
+            border: 4px solid white;
+            flex-shrink: 0;
+        }
+
+        .details {
+            padding: 25px;
+            border: 2px solid cyan;
+            box-shadow:
+                0 0 10px rgba(0, 255, 255, 0.6),
+                0 0 25px rgba(0, 255, 255, 0.4);
+        }
+
+        .details h3 {
+            margin-bottom: 15px;
+            color: cyan;
+        }
+
+        .details p {
+            line-height: 1.6;
+        }
+
+        /* ===== MOBILE (GRID) ===== */
+        @media (max-width: 768px) {
+            .content {
+                display: grid;
+                grid-template-columns: 1fr;
+                justify-items: center;
+                gap: 25px;
+            }
+
+            img {
+                height: 220px;
+                width: 220px;
+            }
+
+            .details {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="MAIN">
+
+        <header>
+            <h1>About Me</h1>
+            <p>Solo · Developer · Web Designer</p>
+        </header>
+
+        <div class="content">
+            <img src="ss.jpg" alt="My Image">
+
+            <div class="details">
+                <h3>Who I am?</h3>
+                <p>
+                    I am a passionate frontend developer who enjoys turning ideas into interactive and user-friendly
+                    web experiences. I work with HTML, CSS, and JavaScript to build responsive and visually appealing
+                    interfaces. I focus on clean design, smooth user interactions, and writing organized, maintainable
+                    code. I enjoy learning new frameworks and tools to stay updated with modern web trends. My goal is
+                    to create websites that are both functional and enjoyable for users.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

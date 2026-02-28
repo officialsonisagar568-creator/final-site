@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font
+awesome/6.5.1/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #000;
+            color: #fff;
+            padding: 60px 20px;
+        }
+
+        /* HEADER */
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .header h1 {
+            font-size: 40px;
+        }
+
+        .header span {
+            color: #00f5ff;
+        }
+
+        .header p {
+            margin-top: 10px;
+            color: #888;
+        }
+
+        /* SKILLS GRID */
+        .skills {
+            max-width: 1000px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        /* SKILL CARD */
+        .skill {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 25px;
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 0 20px rgba(0, 245, 255, 0.15);
+        }
+
+        /* ICON */
+        .skill i {
+            font-size: 34px;
+            color: #00f5ff;
+            margin-bottom: 14px;
+        }
+
+        /* TEXT */
+        .skill h3 {
+            margin-bottom: 8px;
+            font-size: 18px;
+        }
+
+        .skill p {
+            font-size: 14px;
+            color: #bbb;
+            line-height: 1.5;
+        }
+
+        /* FOOTER */
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            font-size: 14px;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <h1>My <span>Skills</span></h1>
+        <p>Simple. Practical. Built through real practice.</p>
+    </div>
+    <div class="skills">
+        <div class="skill">
+            <i class="fa-brands fa-html5"></i>
+            <h3>HTML5</h3>
+            <p>Writing clean, semantic markup that forms a strong foundation for any website.</p>
+        </div>
+        <div class="skill">
+            <i class="fa-brands fa-css3-alt"></i>
+            <h3>CSS3</h3>
+            <p>Creating responsive layouts and modern dark UI designs with attention to detail.</p>
+        </div>
+        <div class="skill">
+            <i class="fa-brands fa-js"></i>
+            <h3>JavaScript</h3>
+            <p>Adding logic, interactivity, and dynamic behavior to web pages.</p>
+        </div>
+        <div class="skill">
+            <i class="fa-solid fa-palette"></i>
+            <h3>UI Design</h3>
+            <p>Designing clean, user-focused interfaces that look good and feel intuitive.</p>
+        </div>
+        <div class="skill">
+            <i class="fa-solid fa-laptop-code"></i>
+            <h3>Problem Solving</h3>
+            <p>Breaking problems into steps and building solutions through practice.</p>
+        </div>
+        <div class="skill">
+            <i class="fa-solid fa-brain"></i>
+            <h3>Continuous Learning</h3>
+            <p>Improving skills daily by building, experimenting, and refining concepts.</p>
+        </div>
+    </div>
+    <div class="footer">
+        © 2026 • Skills shaped by consistency, not shortcuts
+    </div>
+</body>
+
+</html>
